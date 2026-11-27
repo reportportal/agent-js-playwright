@@ -30,4 +30,4 @@ Event types come from `EVENTS` in `@reportportal/client-javascript/constants`. A
 
 ## Release conventions
 
-Update `CHANGELOG.md` (without version and date block - they are generated automatically during release, the changelog format is https://keepachangelog.com/en/1.1.0/) and `VERSION` / `package.json` for releases. `develop` is the working branch; `master` is the release branch, and versions on develop carry `-SNAPSHOT`. Node.js >=16 is the minimum supported version.
+Update `CHANGELOG.md` (without version and date block - they are generated automatically during release, the changelog format is https://keepachangelog.com/en/1.1.0/) and `version_fragment` / `package.json` for releases. `develop` is the working branch; `master` is the release branch, and versions on develop carry `-SNAPSHOT`. Node.js >=16 is the minimum supported version.
