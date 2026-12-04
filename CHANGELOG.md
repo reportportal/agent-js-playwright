@@ -1,3 +1,5 @@
+### Security
+- Addressed [CVE-2026-102276](https://www.cve.org/CVERecord?id=CVE-2026-102276), [CVE-2026-102277](https://www.cve.org/CVERecord?id=CVE-2026-102277), [CVE-2026-102278](https://www.cve.org/CVERecord?id=CVE-2026-102278), [CVE-2026-111755](https://www.cve.org/CVERecord?id=CVE-2026-111755), [CVE-2026-111756](https://www.cve.org/CVERecord?id=CVE-2026-111756), [CVE-2026-116689](https://www.cve.org/CVERecord?id=CVE-2026-116689), [CVE-2026-118773](https://www.cve.org/CVERecord?id=CVE-2026-118773).
 
 ## [5.5.0] - 2026-09-14
 
