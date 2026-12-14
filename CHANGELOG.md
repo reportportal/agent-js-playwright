@@ -1,3 +1,5 @@
+
+## [5.5.1] - 2026-12-14
 ### Security
 - Addressed [CVE-2026-111755](https://www.cve.org/CVERecord?id=CVE-2026-111755), [CVE-2026-111756](https://www.cve.org/CVERecord?id=CVE-2026-111756), [CVE-2026-116689](https://www.cve.org/CVERecord?id=CVE-2026-116689).
 ### Changed
